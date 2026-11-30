@@ -1,8 +1,6 @@
 # doubletrouble-mammals
 
-Identification and classification of duplicated genes in *Homo sapiens*, *Macaca fascicularis*, *Mus musculus* and *Cavia porcellus* with the R/Bioconductor package [doubletrouble](https://almeidasilvaf.github.io/doubletrouble/), using *Monodelphis domestica* as the only outgroup. The workflow follows the one used by the doubletrouble authors ([paper code and data](https://almeidasilvaf.github.io/doubletrouble_paper/)).
-
-> **Status:** work in progress. The scripts have not yet been validated end to end.
+Identification and classification of duplicated genes in *Homo sapiens*, *Macaca fascicularis*, *Mus musculus* and *Cavia porcellus* with the R/Bioconductor package [doubletrouble](https://almeidasilvaf.github.io/doubletrouble/), using *Monodelphis domestica* as outgroup. The workflow follows the one used by the doubletrouble authors ([paper code and data](https://almeidasilvaf.github.io/doubletrouble_paper/)).
 
 ## What it does
 
@@ -45,7 +43,7 @@ Species, outgroup, Ensembl release and parameters are set in `config.sh`.
 
 ## Outputs
 
-Results are written to `results/` (not tracked by git):
+Results are written to `results/`:
 
 - `results/classification/`: pairs, genes and counts per duplication mode.
 - `results/kaks/`: Ka, Ks and Ka/Ks per pair.
@@ -64,6 +62,3 @@ If you use this workflow, cite doubletrouble:
 
 Almeida-Silva F, Van de Peer Y. doubletrouble: an R/Bioconductor package for the identification, classification, and analysis of gene and genome duplications. *Bioinformatics* (2025). https://doi.org/10.1093/bioinformatics/btaf043
 
-## License
-
-Add your license here (for example MIT).
